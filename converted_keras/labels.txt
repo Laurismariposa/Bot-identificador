@@ -1,0 +1,3 @@
+0 Leopardos
+1 Guepardos
+2 Jaguares
