@@ -128,4 +128,3 @@ async def diferenciar(ctx):
 
 
 
-bot.run("MTQzNTQwMzUyMjA5ODIwNDczMg.GdaJE_.M-Q3bYHzr45vIk-q7DLplwu7TnLY3QK-3Tqri4")
